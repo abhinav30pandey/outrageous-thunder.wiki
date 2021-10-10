@@ -1,2 +1,1 @@
-Welcome to the lambda wiki!
-# python is very popular high level language created by guido van rossum.* ![GUIDO](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblog.dropbox.com%2Ftopics%2Fwork-culture%2F-the-mind-at-work--guido-van-rossum-on-how-python-makes-thinking&psig=AOvVaw3KKGdIG8Opmo1XYnCJXfza&ust=1627653812778000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOCIz465iPICFQAAAAAdAAAAABAD)
+Welcome to the outrageous-thunder  !
